@@ -10,11 +10,11 @@ function prompt {
 When you run `Import-Module posh-git`, posh-git checks to see if the PowerShell default prompt is the current prompt.
 If it is, then posh-git will install a posh-git default prompt that looks like this in v0.x:
 
-![C:\Users\Keith\GitHub\posh-git [master ≡]> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptNoAbbrevHome.png "C:\Users\Keith\GitHub\posh-git [master ≡]> ")
+![C:\Users\Keith\GitHub\posh-git [master ≡]> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptNoAbbrevHome.png "C:\Users\Keith\GitHub\posh-git [master ≡]> ")
 
 And looks like this in v1:
 
-![C:\Users\Keith\GitHub\posh-git [master ≡]> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptDefault.png "C:\Users\Keith\GitHub\posh-git [master ≡]> ")
+![C:\Users\Keith\GitHub\posh-git [master ≡]> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptDefault.png "C:\Users\Keith\GitHub\posh-git [master ≡]> ")
 
 ## v0.x - Customizing the posh-git prompt
 
@@ -26,7 +26,7 @@ $GitPromptSettings.AfterText += "`n"
 
 This results in the following prompt that provides plenty of room to type commands without wrapping e.g.:
 
-![C:\Users\Keith\GitHub\posh-git [master ≡]&#10;> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptTwoLine.png "C:\Users\Keith\GitHub\posh-git [master ≡]&#10;> ")
+![C:\Users\Keith\GitHub\posh-git [master ≡]&#10;> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptTwoLine.png "C:\Users\Keith\GitHub\posh-git [master ≡]&#10;> ")
 
 You can also customize the default prompt prefix text e.g.:
 
@@ -66,7 +66,7 @@ $GitPromptSettings.DefaultPromptPrefix.ForegroundColor = [ConsoleColor]::Magenta
 
 This will change the prompt to:
 
-![02-18 13:45:19 ~\GitHub\posh-git [master ≡]> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptPrefix.png "02-18 13:45:19 ~\GitHub\posh-git [master ≡]> ")
+![02-18 13:45:19 ~\GitHub\posh-git [master ≡]> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptPrefix.png "02-18 13:45:19 ~\GitHub\posh-git [master ≡]> ")
 
 If you would prefer not to have any path under your home directory abbreviated with `~`, use the following setting:
 
@@ -76,7 +76,7 @@ $GitPromptSettings.DefaultPromptAbbreviateHomeDirectory = $false
 
 This will change the prompt to:
 
-![C:\Users\Keith\GitHub\posh-git [master ≡]> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptNoAbbrevHome.png "C:\Users\Keith\GitHub\posh-git [master ≡]> ")
+![C:\Users\Keith\GitHub\posh-git [master ≡]> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptNoAbbrevHome.png "C:\Users\Keith\GitHub\posh-git [master ≡]> ")
 
 If you would like to change the color of the path, you can use the following setting on Windows:
 
@@ -96,7 +96,7 @@ $GitPromptSettings.DefaultPromptPath.ForegroundColor = 0xFFA500
 
 This will change the prompt to:
 
-![~\GitHub\posh-git [master ≡]> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptOrangePath.png "~\GitHub\posh-git [master ≡]> ")
+![~\GitHub\posh-git [master ≡]> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptOrangePath.png "~\GitHub\posh-git [master ≡]> ")
 
 If you would like to make your prompt span two lines, with a newline after the Git status summary, use this setting:
 
@@ -106,7 +106,7 @@ $GitPromptSettings.DefaultPromptBeforeSuffix.Text = '`n'
 
 This will change the prompt to:
 
-![~\GitHub\posh-git [master ≡]&#10;> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptTwoLine.png "~\GitHub\posh-git [master ≡]&#10;> ")
+![~\GitHub\posh-git [master ≡]&#10;> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptTwoLine.png "~\GitHub\posh-git [master ≡]&#10;> ")
 
 You can swap the order of the path and the Git status summary with the following setting:
 
@@ -116,7 +116,7 @@ $GitPromptSettings.DefaultPromptWriteStatusFirst = $true
 
 This will change the prompt to:
 
-![[master ≡] ~\GitHub\posh-git> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptStatusFirst.png "[master ≡] ~\GitHub\posh-git> ")
+![[master ≡] ~\GitHub\posh-git> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptStatusFirst.png "[master ≡] ~\GitHub\posh-git> ")
 
 Finally, you can combine these settings to customize the posh-git prompt fairly significantly.
 In the `DefaultPromptSuffix` field below, we are prepending the PowerShell history id number before the prompt char `>` e.g.:
@@ -130,7 +130,7 @@ $GitPromptSettings.DefaultPromptSuffix = ' $((Get-History -Count 1).id + 1)$(">"
 
 This will change the prompt to:
 
-![[master ≡] ~\GitHub\posh-git&#10;02-18 14:04:35 38> ](https://github.com/dahlbyk/posh-git/wiki/images/PromptCustom.png "[master ≡] ~\GitHub\posh-git&#10;02-18 14:04:35 38> ")
+![[master ≡] ~\GitHub\posh-git&#10;02-18 14:04:35 38> ](https://github.com/soredake/posh-git-fork/wiki/images/PromptCustom.png "[master ≡] ~\GitHub\posh-git&#10;02-18 14:04:35 38> ")
 
 If you'd like to make any of these changes permanent i.e. available whenever you start PowerShell, put the corresponding
 setting(s) in one of your profile scripts **after** the line that imports posh-git.
@@ -154,7 +154,7 @@ Prompt layout when DefaultPromptWriteStatusFirst is set to $true:
 
 This is the complete list of settings that can be configured with `$GitPromptSettings`:
 
-![GitPromptSettings display](https://github.com/dahlbyk/posh-git/wiki/images/GitPromptSettings.png "GitPromptSettings display")
+![GitPromptSettings display](https://github.com/soredake/posh-git-fork/wiki/images/GitPromptSettings.png "GitPromptSettings display")
 
 ## Creating your own prompt function
 
